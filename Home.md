@@ -52,11 +52,13 @@ This goes to the directory MyPDBdirectory and automatically calculates all of th
 ***
 ## Currently in development:  
 * generates fish plot for each pdb
-    * This is nearly done, just unsure if there is a better way that this can be saved. Also may have slight issue for points near 0.
+    	* This is nearly done, but there are difficulties for k^2 values near 0 as the script does not converge in a timely fashion.
 * use mplot3d/matplotlib to draw the tryptophan and heme structures, draw the transition dipoles for each as well as the transition vector
-* Half done, can plot some coordinates, would be nicer to be able to draw the heme structure as well as the trp stucture to easier visualize. Not sure how useful this is, but might be a useful 'sight test' for some cases.
+	* Half done, can plot some coordinates, would be nicer to be able to draw the heme structure as well as the trp stucture to easier visualize. Not sure how useful this is, but might be a useful 'sight test' for some cases.
 * create relation database (SQL?) that contains trp-heme kappa squared for all heme proteins that stores the image for each
-* currently have a CSV that stores data. No image storage. Seems to work for 1MBD, but some issue with 1JP6. Looks like a problem with arccos invalid argument. maybe blowing up?
+* currently have a CSV that stores data for k^2 and distance. No image storage. 
+	* Seems to work for many PDBs, but may have some issues for PDBs that have values near zero.
+		* Looks like a problem with arccos invalid argument that is causing problems?
 
 ***
 
@@ -67,4 +69,5 @@ This goes to the directory MyPDBdirectory and automatically calculates all of th
         * currently aborts script if there are no trps found
 * read from large MD file to map distance and kappa squared over time (need old MD files for this)
 * determine if hemes are normal or disordered depending on structure?
-* compare ksq values with other literature (FRET book?)
+* compare ksq values with other literature
+	* Resonance Energy Transfer Theory and Data. B Wieb Van Der Meer, George Coker, III, S.-Y. Simon Chen.
