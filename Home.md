@@ -37,7 +37,7 @@ The files/directories needed are 'kappa-squared.py', 'k_sq_db.csv' and a directo
 This will calculate kappa squared for the pdb file 1MBD for tryptophan 7.
 
 ### Example of other valid usage:
-$ python kappa-squared.py 1MBD 
+`$ python kappa-squared.py 1MBD `
 
 This measure the kappa squared for all trp positions (7 and 14 in this case).
 ### Example of other valid usage:
